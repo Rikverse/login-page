@@ -1,0 +1,323 @@
+.{
+  width: 0;
+  padding: 0;
+}
+.main{
+  width: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%), url(image3.jpg);
+  background-position: center;
+  background-size: cover;
+  height:100%;
+}
+
+.navbar{
+  width: 1200px;
+  height: 75px;
+  margin: auto;
+}
+
+.icon{
+  width: 200px;
+  float: left;
+  height: 70px;
+}
+
+.logo{
+  color: orangered;
+  font-size: 35px;
+  font-family: 'Times New Roman';
+  padding-left: 10px;
+  float: left;
+  padding-top: 0.5px;
+}
+
+.menu{
+  width: 400px;
+  float: left;
+  height: 70px;
+}
+
+ul{
+  float:left;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul li{
+  list-style: none;
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: 14px;
+
+}
+
+ul li a{
+  text-decoration: none;
+  color: white;
+  font-family: Arial;
+  font-weight: bold;
+  transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+  color: orange;
+
+}
+
+.search{
+  width: 330px;
+  float: left;
+  margin-left: 270px;
+
+}
+
+.srch{
+  font-family: 'Times New Roman';
+  width: 200px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid orangered;
+  margin-top: 13px;
+  color: white;
+  border-right: none;
+  font-size: 16px;
+  float: left;
+  padding: 10px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.btn{
+  width: 100px;
+  height: 40px;
+  background:orangered;
+  border: 1px solid orangered;
+  margin-top: 13px;
+  color: white;
+  font-size: 15px;
+  border-bottom-right-radius: 5px;
+}
+
+.btn:focus{
+  outline:none;
+}
+
+.srch:focus{
+  outline: none;
+}
+
+.content{
+  width: 1200px;
+  height: auto;
+  margin: auto;
+  color: white;
+  position: relative;
+}
+
+.content .par{
+  padding-left: 20px;
+  padding-bottom: 20px;
+  font-family: 'Times New Roman';
+  letter-spacing: 1.2px;
+  line-height: 30px;
+
+}
+
+.content h1{
+  font-family: Arial;
+  font-size: 50px;
+  padding-left: 20px;
+  margin-top: 5%;
+  letter-spacing: 2px;
+}
+
+.content .cn{
+  width: 160px;
+  height: 40px;
+  background: orangered;
+  border:none;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+    transition: .5s ease;
+}
+
+.content .cn a{
+  text-decoration: none;
+  color: black;
+  transition: .5s ease;
+}
+
+.cn:hover{
+  background-color: white;
+}
+
+.content span{
+  color: orangered;
+  font-size: 60px;
+}
+
+.form{
+  width: 250px;
+  height: 300px;
+  background: linear-gradient(to top, rgba(0,0,0,0.8)90%, rgba(0,0,0,0.5)90%);
+  position: absolute;
+  top: 20px;
+  left: 870px;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.form h2{
+  width: 210px;
+  font-family: sans-serif;
+  text-align: center;
+  color: orangered;
+  font-size: 22px;
+  background-color: white;
+  border-radius: 10px;
+  margin:2px;
+  padding:8px;
+}
+
+.form input{
+  width: 240px;
+  height: 35px;
+  background:transparent;
+  border-bottom: 1px solid orangered;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  color: white;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: 30px;
+  font-family: sans-serif;
+}
+
+.form input:focus{
+  outline:none
+}
+
+::placeholder{
+  color: white;
+  font-family: Arial;
+}
+
+.btnn{
+  width: 240px;
+  height: 40px;
+  background:orangered;
+  border: none;
+  margin-top: 30px;
+  font-size:18px;
+  border-radius: 18px;
+  cursor: pointer;
+  color: white;
+  transition: .5s ease-in-out;
+}
+
+.btnn:hover{
+  background: white;
+  color: orangered;
+}
+
+.btnn a{
+  text-decoration: none;
+  color:black;
+  font-weight: bold;
+}
+
+.bo{
+  width: 1200px;
+  height: 400px;
+  float: left;
+  display:flex;
+  flex-wrap: nowrap;
+  margin-top: 100px;
+  margin-left: 50px;
+  background-color: black 50%;
+}
+
+.bo h3{
+  width: 250px;
+  height: 300px;
+  background: linear-gradient(to top, rgb(0, 0, 0, 0.5)10%, rgb(0, 0, 0, 0.5)50%);
+  margin:20px;
+  border: 1px solid orangered;
+  text-align:center;
+  font-size: 22px;
+  border-radius: 10px;
+  transition: .4s ease-in-out;
+}
+
+.bo h3:hover{
+  width: 400px;
+  height: 400px;
+  background: orangered;
+  border-radius: 70px;
+
+}
+
+.bo h3 a{
+  text-decoration: none;
+  color: rgba(243, 128, 75, 0.918);
+  padding-top: 10px;
+}
+
+.work{
+  width:50vh;
+  height: auto;
+  margin: auto;
+  color: red;
+  position: relative;
+}
+
+.head{
+  font-size: large;
+  font-family: 'Times New Roman';
+  float: left;
+}
+
+.head h1{
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 70px;
+  text-align: center;
+  position: absolute;
+}
+.head h1 .a{ 
+  color: white;
+  font-size: 70px;
+}
+
+.work .types{
+  width: 900px;
+  height: 400px;
+  float: left;
+  display:flex;
+  flex-wrap: nowrap;
+  margin-top: 100px;
+  margin-left: 50px;
+  background-color: black 50%;
+}
+
+.work .types h3{
+  width: 250px;
+  height: 300px;
+  background: linear-gradient(to top, rgba(97, 6, 243, 0.5)10%, rgba(11, 15, 201, 0.5)50%);
+  margin:20px;
+  border: 1px solid orangered;
+  text-align:center;
+  font-size: 22px;
+  border-radius: 10px;
+  transition: .4s ease-in-out;
+}
+
+.work .types h5 .a{
+  color: rgb(133, 170, 166);
+  text-decoration: none;
+  font-size: 40px;
+}
